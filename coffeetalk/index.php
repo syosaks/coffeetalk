@@ -7,13 +7,7 @@ if (!isset($_SESSION['logged_in']) || $_SESSION['logged_in'] !== true) {
     exit();
 }
 
-require 'db_connect.php';
 
-$result   = mysqli_query($con, "SELECT * FROM product ORDER BY Category, ProductName");
-$products = [];
-while ($row = mysqli_fetch_assoc($result)) {
-    $products[] = $row;
-}
 
 ?>
 

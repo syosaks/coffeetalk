@@ -2,7 +2,7 @@
 $host = "localhost";
 $user = "root";
 $pass = "";
-$db = "inventory_system";
+$db = "coffee_talk";
 
 $conn = new mysqli($host, $user, $pass, $db);
 
